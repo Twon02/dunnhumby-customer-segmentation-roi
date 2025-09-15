@@ -1,0 +1,16 @@
+
+# data
+data/raw/
+data/processed/transactions_clean*.csv*
+data/processed/chunks/
+# notebooks caches
+.ipynb_checkpoints/
+*.out.ipynb
+# venv / OS clutter
+.venv/
+__pycache__/
+.DS_Store
+# IDE
+.vscode/
+# big artifacts (optional keep twbx)
+# *.twbx
